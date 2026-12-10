@@ -3,16 +3,18 @@ Copyright (c) 2008, 2026, Oracle and/or its affiliates.
 This is a release of MySQL Connector/C++, the C++ interface for communicating
 with MySQL servers.
 
-License information can be found in the LICENSE.txt file.
-
-This distribution may include materials developed by third parties.
-For license and attribution notices for these materials, please refer to the LICENSE.txt file.
+License information can be found in the LICENSE.txt file. This distribution may
+include materials developed by third parties. For license and attribution
+notices for these materials, please refer to the LICENSE.txt file.
 
 For more information on MySQL Connector/C++, visit
-  https://dev.mysql.com/doc/connector-cpp/en/
+https://dev.mysql.com/doc/connector-cpp/en/.
 
 For additional downloads and the source of MySQL Connector/C++, visit
-  http://dev.mysql.com/downloads
+http://dev.mysql.com/downloads.
+
+Contributing information for code and non-code submissions can be found in the
+CONTRIBUTING.md file.
 
 MySQL Connector/C++ is brought to you by the MySQL team at Oracle.
 
@@ -26,6 +28,16 @@ You can find the documentation on the MySQL website at
 For the new features/bugfix history, see release notes at
 <https://dev.mysql.com/doc/relnotes/connector-cpp/en/news-8-0.html>.
 Note that the initial releases used major version 2.0.
+
+RPM UPGRADES
+============
+
+Current RPM distributions no longer include the mysql-connector-c++-compat
+package or the legacy JDBC ABI 9 libraries. Upgrades from pre-9.0 installations
+that require ABI 9 compatibility are unsupported by current RPM packages.
+Applications that depend on ABI 9 must retain a suitable older package or be
+rebuilt against a supported Connector/C++ ABI before upgrading. Existing
+compatibility package installations are not migrated automatically.
 
 CONTACT
 =======

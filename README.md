@@ -6,14 +6,20 @@ For detailed information please visit the official [MySQL Connector/C++ document
 
 ## Licensing
 
-Please refer to files README and LICENSE, available in this repository, and [Legal Notices in documentation](https://dev.mysql.com/doc/connector-cpp/8.0/en/preface.html) for further details. 
+Please refer to the [README.txt](README) and [LICENSE.txt](LICENSE) files, available in this repository, and [Legal Notices in documentation](https://dev.mysql.com/doc/connector-cpp/8.0/en/preface.html) for further details. 
 
-## Download & Install
+## Contributing
+
+We greatly appreciate feedback from our users, including bug reports and code contributions. Your input helps us improve, and we thank you for any issues you report or code you contribute. Please refer to the [contributing](CONTRIBUTING.md) document for additional information.
+
+### Download & Install
 
 MySQL Connector/C++ can be installed from pre-compiled packages that can be downloaded from the [MySQL downloads page](https://dev.mysql.com/downloads/connector/cpp/).
 The process of installing of Connector/C++ from a binary distribution is described in [MySQL online manuals](https://dev.mysql.com/doc/connector-cpp/8.0/en/connector-cpp-installation-binary.html)
 
-### Building from sources
+Current RPM distributions no longer include the `mysql-connector-c++-compat` package or the legacy JDBC ABI 9 libraries. Upgrades from pre-9.0 installations that require ABI 9 compatibility are unsupported by current RPM packages. Applications that depend on ABI 9 must retain a suitable older package or be rebuilt against a supported Connector/C++ ABI before upgrading. Existing compatibility package installations are not migrated automatically.
+
+### Build From Source
 
 MySQL Connector/C++ can be installed from the source. Please check [MySQL online manuals](https://dev.mysql.com/doc/connector-cpp/8.0/en/connector-cpp-installation-source.html)
 
