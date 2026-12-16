@@ -219,7 +219,7 @@ set(LIB_NAME_BASE "mysqlcppconnx")
 set(LIB_NAME_STATIC "${LIB_NAME_BASE}-static")
 
 if(WIN32 AND STATIC_MSVCRT)
-  set(LIB_NAME_STATIC "${LIB_NAME}-mt")
+  set(LIB_NAME_STATIC "${LIB_NAME_STATIC}-mt")
 endif()
 
 if(BUILD_STATIC)
